@@ -1,18 +1,20 @@
 ## Hi there, I'm Muica-Szilagyi Cristian 👋
 
-🚀 About Me
+🚀 **Software Developer | Backend Architecture, API Integration & Real-Time Systems**
 
-👋 Hi! I'm a student at UMFST, passionate about software development, mobile apps, and web technologies. I enjoy working on projects that challenge me to learn and improve my skills.
+### 👨‍💻 About Me
+I am a Computer Science professional focused on building scalable server-side applications, managing continuous data streams, and designing distributed systems. My experience ranges from hands-on industry practice with RESTful integrations to developing complex randomized simulation engines.
 
-💻 Tech Stack
+### 🛠️ Tech Stack & Arsenal
+*   **Backend & Integration:** C# (.NET), Node.js, RESTful APIs, SQL
+*   **Architecture & Data Flow:** Distributed Systems, WebSockets, Dual-Server configurations, Asynchronous Programming
+*   **Core Languages:** JavaScript / TypeScript, Java, Kotlin, C++
+*   **Security & Tools:** Git, Web Security fundamentals (OWASP)
 
-    🟣 Languages: Kotlin, Java, JavaScript (ES6+), C/C++, C#, MySQL
-    ⚡ Frameworks & Tools: .NET (C#), WebSocket
-    🎯 Interests: Mobile development, real-time applications
-
-📌 Current Projects
-
-🔹 StreamNet – A live streaming mobile app using Kotlin, WebSocket, and a .NET server.
+### 🔭 Highlighted Projects
+*   **StreamNet:** Engineered a distributed dual-server backend (C#) powering a live streaming mobile application. Implemented WebSockets for low-latency, high-throughput bidirectional communication.
+*   **Core Engine (RTA):** Developing a high-performance mathematical simulation engine based on Random Time Automata to model complex, time-dependent probabilistic systems.
+*   **Third-Party Integration:** Built applications relying heavily on asynchronous JavaScript logic to consume, parse, and integrate external REST APIs for real-time data handling.
 
 📫 Get in Touch
 
